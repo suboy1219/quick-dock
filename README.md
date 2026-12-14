@@ -1,5 +1,7 @@
 # QuickDock
 
+**QuickDock is a Windows application launcher with a customizable mouse shortcut that opens a quick-access app menu near the cursor.**
+
 官网: [https://suboy1219.github.io/suboy](https://suboy1219.github.io/suboy)
 
 **简体中文** | [English](#english)
